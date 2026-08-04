@@ -1,0 +1,34 @@
+{
+  "product_name_rules": {},
+  "product_types": {
+    "非纸制品": {
+      "fulfillment_method": "厂商直发",
+      "reason": "非纸制品默认厂商直发"
+    },
+    "色纸": {
+      "fulfillment_method": "厂商直发",
+      "reason": "色纸默认厂商直发"
+    },
+    "小卡": {
+      "minimum_quantities": {"default": 10}
+    },
+    "方卡": {},
+    "明信片": {},
+    "拍立得": {},
+    "卡牌": {},
+    "邮票": {},
+    "邮票贴纸": {},
+    "贴纸": {
+      "minimum_quantities": {"single": 10}
+    },
+    "银卡纸明信片": {
+      "minimum_quantities": {"default": 5}
+    },
+    "珠光明信片": {
+      "minimum_quantities": {"default": 10}
+    },
+    "银卡纸方卡": {
+      "minimum_quantities": {"default": 5}
+    }
+  }
+}
